@@ -1,0 +1,10 @@
+# Dependencies / build artefacts
+node_modules/
+.vercel/
+.DS_Store
+*.log
+
+# Tangison private values (never commit)
+.tangison-private/
+**/banking.private.md
+**/*.secret.md
